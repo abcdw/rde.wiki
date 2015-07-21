@@ -5,7 +5,9 @@
   - https://wiki.gentoo.org/wiki/Lenovo_ThinkPad_T440s
   - https://wiki.gentoo.org/wiki/Lenovo_ThinkPad_T420s
   - https://wiki.archlinux.org/index.php/Lenovo_ThinkPad_X250
+  - [handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64)
 * SSD:
+  - [SSD Tuning for linux](https://freeswitch.org/confluence/display/FREESWITCH/SSD+Tuning+for+Linux)
 * WM:
   - http://help.ubuntu.ru/wiki/awesome
   - http://habrahabr.ru/post/149994/
