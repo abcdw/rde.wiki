@@ -8,6 +8,7 @@
   - [handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64)
 * SSD:
   - [SSD Tuning for linux](https://freeswitch.org/confluence/display/FREESWITCH/SSD+Tuning+for+Linux)
+  - https://wiki.gentoo.org/wiki/SSD
 * WM:
   - http://help.ubuntu.ru/wiki/awesome
   - http://habrahabr.ru/post/149994/
