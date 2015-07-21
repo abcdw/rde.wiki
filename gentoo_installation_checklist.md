@@ -3,3 +3,4 @@
 * SSD:
 * WM:
   - http://help.ubuntu.ru/wiki/awesome
+  - http://habrahabr.ru/post/149994/
